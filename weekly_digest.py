@@ -7,7 +7,7 @@ from PIL import ImageDraw
 
 BOT_TOKEN = os.environ["BOT_TOKEN"].strip()
 CHAT_ID = os.environ["CHAT_ID"].strip()
-PLATFORM = os.environ.get("PLATFORM", "telegram").strip().lower()  # "telegram" یا "bale"
+PLATFORM = os.environ.get("PLATFORM", "bale").strip().lower()  # "telegram" یا "bale"
 MIN_MAGNITUDE = float(os.environ.get("MIN_MAGNITUDE", "4.0"))
 
 API_BASE = (
