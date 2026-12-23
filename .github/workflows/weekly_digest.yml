@@ -27,6 +27,6 @@ jobs:
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
-          PLATFORM: "telegram"    # برای مخزن بله این مقدار را به "bale" تغییر دهید
+          PLATFORM: "bale"    # برای مخزن بله این مقدار را به "bale" تغییر دهید
           MIN_MAGNITUDE: "4.0"
         run: python weekly_digest.py
